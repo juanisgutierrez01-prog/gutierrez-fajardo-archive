@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gutiérrez Fajardo Archive — Arquitectura</title>
+  <meta name="description" content="Portafolio de arquitectura de Juanita Gutiérrez Fajardo." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav">
+    <a href="#top" class="nav__brand">G—F <span><span class="arch-hl">Arch</span><span class="ive">ive</span></span></a>
+    <nav class="nav__links">
+      <a href="#index">Índice</a>
+      <a href="#about">Perfil</a>
+      <a href="#contact">Contacto</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="hero__meta mono">
+      <span>Arquitectura</span>
+      <span id="hero-count">—</span>
+      <span>Bogotá, CO</span>
+    </div>
+    <div class="cyl" id="cyl" aria-label="Proyectos">
+      <div class="cyl__stage"><div class="cyl__ring" id="cyl-ring"></div></div>
+      <div class="cyl__caption mono">
+        <span id="cyl-num">001</span>
+        <span id="cyl-title" class="cyl__title"></span>
+        <span id="cyl-cat"></span>
+      </div>
+    </div>
+    <h1 class="hero__title">
+      <span class="line">Gutiérrez</span>
+      <span class="line">Fajardo</span>
+      <span class="line line--italic"><span class="arch-hl">Arch</span><span class="ive">ive</span></span>
+    </h1>
+    <div class="hero__foot">
+      <p class="hero__lead">Un registro de proyectos, procesos y exploraciones espaciales.</p>
+      <a href="#index" class="mono hero__scroll">Ver archivo ↓</a>
+    </div>
+  </section>
+
+  <!-- INDEX -->
+  <section class="index" id="index">
+    <div class="section-head">
+      <h2 class="mono">Índice de proyectos</h2>
+      <div class="controls mono">
+        <div class="filters" id="filters"></div>
+        <div class="view-toggle">
+          <button data-view="grid" class="is-active">Galería</button>
+          <button data-view="list">Lista</button>
+        </div>
+      </div>
+    </div>
+    <div class="projects projects--grid" id="projects"></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="section-head"><h2 class="mono">Perfil</h2></div>
+    <div class="about__grid">
+      <div class="about__photo" id="about-photo"></div>
+      <div class="about__text">
+        <p class="about__bio" id="about-bio"></p>
+        <dl class="about__facts mono" id="about-facts"></dl>
+        <a class="btn mono" id="cv-link" href="#" target="_blank" rel="noopener">Descargar CV ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="section-head"><h2 class="mono">Contacto</h2></div>
+    <a class="contact__mail" id="contact-mail" href="#"></a>
+    <ul class="contact__links mono" id="contact-links"></ul>
+  </section>
+
+  <footer class="footer mono">
+    <span>© <span id="year"></span> Gutiérrez Fajardo Archive</span>
+    <a href="#top">Volver arriba ↑</a>
+  </footer>
+
+  <!-- PROJECT OVERLAY -->
+  <div class="overlay" id="overlay" aria-hidden="true">
+    <div class="overlay__bar mono">
+      <span id="ov-index"></span>
+      <button class="overlay__close" id="ov-close" aria-label="Cerrar">Cerrar ✕</button>
+    </div>
+    <div class="overlay__body">
+      <aside class="overlay__info">
+        <h3 class="overlay__title" id="ov-title"></h3>
+        <dl class="overlay__facts mono" id="ov-facts"></dl>
+        <p class="overlay__desc" id="ov-desc"></p>
+        <div class="overlay__nav mono">
+          <button id="ov-prev">← Anterior</button>
+          <button id="ov-next">Siguiente →</button>
+        </div>
+      </aside>
+      <div class="overlay__gallery" id="ov-gallery"></div>
+    </div>
+  </div>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox__btn lightbox__prev mono" id="lb-prev">←</button>
+    <figure class="lightbox__fig" id="lb-fig"></figure>
+    <button class="lightbox__btn lightbox__next mono" id="lb-next">→</button>
+    <span class="lightbox__count mono" id="lb-count"></span>
+    <button class="lightbox__close mono" id="lb-close">Cerrar ✕</button>
+  </div>
+
+  <script src="projects.js"></script>
+  <script src="main.js"></script>
+  <script src="cylinder.js"></script>
+</body>
+</html>

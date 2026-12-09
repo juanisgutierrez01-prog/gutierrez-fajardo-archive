@@ -89,7 +89,6 @@ const CV = {
       items: [
         { when: "Ago — Oct 2026", what: "Asesora de ventas y editora de video para redes sociales", where: "Cinnamon Shuga", note: "" },
         { when: "Jun 2025", what: "Recepcionista", where: "Life — Clínica oncológica", note: "Summer job." },
-        { when: "Jun 2023 · Jun 2024", what: "Organización de eventos deportivos", where: "Pumas Basketball Club", note: "" },
       ],
     },
     {

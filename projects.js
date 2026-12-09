@@ -13,11 +13,11 @@ const PROFILE = {
   facts: [
     ["Formación", "Arquitectura — Pontificia Universidad Javeriana"],
     ["Base", "Bogotá, Colombia"],
-    ["Intereses", "Espacio público · Paisaje · Urbanismo"],
+    ["Intereses", "Interiorismo · Neuroarquitectura · Arquitectura sensorial · Arquitectura salutogénica · Diseño biofílico · Experimentación espacial"],
     ["Herramientas", "Revit · AutoCAD · Adobe · D5 · SketchUp"],
   ],
   cv: null, // ej: "cv-juanita-gutierrez-fajardo.pdf"
-  email: "correo@ejemplo.com",
+  email: "juanita.arquitectura@gmail.com",
   links: [
     ["Instagram", "https://instagram.com/"],
     ["LinkedIn", "https://linkedin.com/"],

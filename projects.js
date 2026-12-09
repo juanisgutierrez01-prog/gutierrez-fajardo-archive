@@ -9,7 +9,7 @@ const PROFILE = {
   name: "Juanita Gutiérrez Fajardo",
   role: "Arquitecta",
   photo: "images/perfil.webp",
-  bio: "Arquitecta enfocada en el espacio público, el paisaje y la relación entre ciudad y naturaleza. [Reemplazar con bio real.]",
+  bio: "Arquitecta en formación, enfocada en el interiorismo y la arquitectura como medio para transformar experiencias, generar bienestar y conectar a las personas con el espacio.",
   facts: [
     ["Formación", "Arquitectura — Pontificia Universidad Javeriana"],
     ["Base", "Bogotá, Colombia"],

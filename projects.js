@@ -81,15 +81,15 @@ const CV = {
       items: [
         { when: "2021 — Actualidad", what: "Arquitectura", where: "Pontificia Universidad Javeriana · Bogotá", note: "" },
         { when: "2020", what: "Bachiller", where: "UNICAB", note: "" },
-        { when: "— 2019", what: "Educación básica y media", where: "Colegio Nuestra Señora del Pilar · Chapinero, Bogotá", note: "" },
+        { when: "2009 — 2019", what: "Educación básica y media", where: "Colegio Nuestra Señora del Pilar · Chapinero, Bogotá", note: "" },
       ],
     },
     {
       title: "Experiencia",
       items: [
+        { when: "Ago — Oct 2026", what: "Asesora de ventas y editora de video para redes sociales", where: "Cinnamon Shuga", note: "" },
         { when: "Jun 2025", what: "Recepcionista", where: "Life — Clínica oncológica", note: "Summer job." },
-        { when: "", what: "Asesora de ventas y editora de video para redes sociales", where: "Cinnamon Shuga", note: "" },
-        { when: "Jun 2023 · Jun 2024", what: "Organización de eventos deportivos", where: "Club de baloncesto", note: "" },
+        { when: "Jun 2023 · Jun 2024", what: "Organización de eventos deportivos", where: "Pumas Basketball Club", note: "" },
       ],
     },
     {

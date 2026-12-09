@@ -28,7 +28,6 @@ const PROJECTS = [
   {
     slug: "patrimonio",
     title: "Patrimonio",
-    year: "2025 — II",
     location: "",
     type: "Patrimonio",
     area: "",
@@ -39,7 +38,6 @@ const PROJECTS = [
   {
     slug: "arquitectura-interior",
     title: "Arquitectura Interior",
-    year: "2025 — I",
     location: "",
     type: "Interiores",
     area: "",
@@ -50,7 +48,6 @@ const PROJECTS = [
   {
     slug: "vivienda-popular",
     title: "Vivienda Popular",
-    year: "2024 — II",
     location: "",
     type: "Vivienda",
     area: "",
@@ -61,7 +58,6 @@ const PROJECTS = [
   {
     slug: "centros-urbanos",
     title: "Centros Urbanos",
-    year: "2023 — II",
     location: "Calle 72, Bogotá",
     type: "Urbanismo",
     area: "",

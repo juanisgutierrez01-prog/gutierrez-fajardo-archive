@@ -67,6 +67,39 @@ const PROJECTS = [
   },
 ];
 
+/* ==========================================================
+   CURRICULUM VITAE
+   - pdf: ruta del PDF para descargar (ej: "cv.pdf"); en null se oculta el botón
+   - Las secciones con "items" se muestran como lista con periodo;
+     las que tienen "tags" se muestran como etiquetas.
+   ========================================================== */
+const CV = {
+  pdf: null,
+  sections: [
+    {
+      title: "Formación",
+      items: [
+        { when: "[Año — Año]", what: "Arquitectura", where: "[Universidad]", note: "" },
+      ],
+    },
+    {
+      title: "Experiencia",
+      items: [
+        { when: "[Año — Año]", what: "[Cargo]", where: "[Empresa / Estudio]", note: "[Descripción breve de funciones o logros]" },
+        { when: "[Año — Año]", what: "[Cargo]", where: "[Empresa / Estudio]", note: "" },
+      ],
+    },
+    {
+      title: "Reconocimientos",
+      items: [
+        { when: "[Año]", what: "[Premio, concurso o mención]", where: "[Entidad]", note: "" },
+      ],
+    },
+    { title: "Software", tags: ["[AutoCAD]", "[Revit]", "[Rhino]", "[SketchUp]", "[Photoshop]", "[Illustrator]", "[InDesign]"] },
+    { title: "Idiomas", tags: ["Español — Nativo", "[Inglés — Nivel]"] },
+  ],
+};
+
 /* Formato de una imagen real:
    images: [
      "images/proyecto-01/render-1.jpg",

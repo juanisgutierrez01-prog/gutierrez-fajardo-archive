@@ -23,3 +23,19 @@
 @media (max-width: 560px) {
   .cv__item { grid-template-columns: 1fr; gap: .3rem; }
 }
+
+/* ---------- RETRATO (perfil) ---------- */
+.about__photo { position: relative; background: radial-gradient(ellipse 60% 55% at 52% 62%, #262523 0%, #161615 45%, transparent 75%); overflow: visible; }
+.about__photo::before {
+  content: ""; position: absolute; inset: 8% -6% 0 10%;
+  border: 1px solid var(--accent); opacity: .55; pointer-events: none;
+}
+.about__photo img { position: relative; object-fit: contain; object-position: bottom; filter: none; }
+.about__photo::after {
+  content: "Juanita Gutiérrez Fajardo — Arquitectura"; position: absolute; left: 10%; bottom: -1.8rem;
+  font-family: var(--mono); font-size: .62rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted);
+}
+@media (max-width: 900px) {
+  .about__photo { margin-bottom: 2.8rem; }
+  .about__photo::before { inset: 8% 0 0 10%; }
+}

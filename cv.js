@@ -15,7 +15,7 @@
             ${it.note ? `<p class="cv__note">${esc(it.note)}</p>` : ""}
           </div>
         </li>`).join("")}</ul>` : ""}
-      ${s.tags ? `<ul class="cv__tags mono">${s.tags.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}
+      ${s.tags ? `<ul class="cv__tags mono">${s.tags.map((t) => typeof t === "string" ? `<li>${esc(t)}</li>` : `<li class="${t.main ? "is-main" : ""}">${esc(t.t)}${t.l ? `<span>${esc(t.l)}</span>` : ""}</li>`).join("")}</ul>` : ""}
     </div>`).join("");
   const dl = document.getElementById("cv-dl");
   CV.pdf ? (dl.href = CV.pdf) : dl.remove();

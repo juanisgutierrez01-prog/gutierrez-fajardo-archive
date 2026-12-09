@@ -6,12 +6,14 @@
 .cv__list { list-style: none; }
 .cv__item { display: grid; grid-template-columns: 8.5rem 1fr; gap: 1rem; padding: 1.1rem 0; border-top: 1px solid var(--line); }
 .cv__item:last-child { border-bottom: 1px solid var(--line); }
-.cv__when { color: var(--muted); padding-top: .35rem; }
+.cv__when { color: var(--muted); padding-top: .35rem; min-height: 1px; }
 .cv__what { font-size: 1.35rem; line-height: 1.2; }
 .cv__where { color: var(--muted); margin-top: .35rem; text-transform: none; letter-spacing: .03em; }
 .cv__note { color: #cfccc5; margin-top: .5rem; font-size: 1.05rem; line-height: 1.45; }
 .cv__tags { list-style: none; display: flex; flex-wrap: wrap; gap: .6rem; }
 .cv__tags li { border: 1px solid var(--line); padding: .55rem .9rem; color: var(--text); text-transform: none; letter-spacing: .03em; transition: border-color .3s, color .3s; }
+.cv__tags li span { color: var(--muted); margin-left: .7rem; font-size: .62rem; letter-spacing: .1em; text-transform: uppercase; }
+.cv__tags li.is-main { border-color: var(--accent); color: var(--accent); }
 .cv__tags li:hover { border-color: var(--accent); color: var(--accent); }
 .cv__dl { border-bottom: 1px solid var(--muted); padding-bottom: .2rem; color: var(--text); }
 .cv__dl:hover { color: var(--accent); border-color: var(--accent); }

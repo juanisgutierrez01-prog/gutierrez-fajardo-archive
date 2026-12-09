@@ -11,10 +11,10 @@ const PROFILE = {
   photo: null, // ej: "images/perfil.jpg"
   bio: "Arquitecta enfocada en el espacio público, el paisaje y la relación entre ciudad y naturaleza. [Reemplazar con bio real.]",
   facts: [
-    ["Formación", "Arquitectura — [Universidad]"],
+    ["Formación", "Arquitectura — Pontificia Universidad Javeriana"],
     ["Base", "Bogotá, Colombia"],
     ["Intereses", "Espacio público · Paisaje · Urbanismo"],
-    ["Herramientas", "[Rhino · AutoCAD · Revit · Adobe]"],
+    ["Herramientas", "Revit · AutoCAD · Adobe · D5 · SketchUp"],
   ],
   cv: null, // ej: "cv-juanita-gutierrez-fajardo.pdf"
   email: "correo@ejemplo.com",
@@ -79,24 +79,39 @@ const CV = {
     {
       title: "Formación",
       items: [
-        { when: "[Año — Año]", what: "Arquitectura", where: "[Universidad]", note: "" },
+        { when: "2021 — Actualidad", what: "Arquitectura", where: "Pontificia Universidad Javeriana · Bogotá", note: "" },
+        { when: "2020", what: "Bachiller", where: "UNICAB", note: "" },
+        { when: "— 2019", what: "Educación básica y media", where: "Colegio Nuestra Señora del Pilar · Chapinero, Bogotá", note: "" },
       ],
     },
     {
       title: "Experiencia",
       items: [
-        { when: "[Año — Año]", what: "[Cargo]", where: "[Empresa / Estudio]", note: "[Descripción breve de funciones o logros]" },
-        { when: "[Año — Año]", what: "[Cargo]", where: "[Empresa / Estudio]", note: "" },
+        { when: "Jun 2025", what: "Recepcionista", where: "Life — Clínica oncológica", note: "Summer job." },
+        { when: "", what: "Asesora de ventas y editora de video para redes sociales", where: "Cinnamon Shuga", note: "" },
+        { when: "Jun 2023 · Jun 2024", what: "Organización de eventos deportivos", where: "Club de baloncesto", note: "" },
       ],
     },
     {
-      title: "Reconocimientos",
-      items: [
-        { when: "[Año]", what: "[Premio, concurso o mención]", where: "[Entidad]", note: "" },
+      title: "Software",
+      tags: [
+        { t: "Revit", l: "Principal", main: true },
+        { t: "AutoCAD", l: "Avanzado" },
+        { t: "InDesign", l: "Avanzado" },
+        { t: "Illustrator", l: "Avanzado" },
+        { t: "Photoshop", l: "Avanzado" },
+        { t: "D5 Render", l: "Avanzado" },
+        { t: "SketchUp", l: "Avanzado" },
+        { t: "Twinmotion", l: "Intermedio" },
       ],
     },
-    { title: "Software", tags: ["[AutoCAD]", "[Revit]", "[Rhino]", "[SketchUp]", "[Photoshop]", "[Illustrator]", "[InDesign]"] },
-    { title: "Idiomas", tags: ["Español — Nativo", "[Inglés — Nivel]"] },
+    {
+      title: "Idiomas",
+      tags: [
+        { t: "Español", l: "Nativo" },
+        { t: "Inglés", l: "B2" },
+      ],
+    },
   ],
 };
 
